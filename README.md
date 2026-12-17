@@ -1,5 +1,23 @@
 # BUNDLE
 
+[English](#english-overview) · [简体中文](#简体中文) · [日本語](#日本語) · [Français](#français)
+
+### English overview
+
+BUNDLE is a local-first personal finance application. It brings balances, transactions, recurring expenses, budgets, and forecasts into a single view that shows where the numbers come from.
+
+### 简体中文
+
+BUNDLE 是一款本地优先的个人财务应用。它在同一视图中汇总余额、交易、定期支出、预算和预测，并说明这些数字的来源。
+
+### 日本語
+
+BUNDLE は、個人の家計を管理するローカルファーストのアプリです。残高、取引、定期支出、予算、見通しを一つの画面にまとめ、数字の根拠を確認できます。
+
+### Français
+
+BUNDLE est une application de finances personnelles conçue pour fonctionner en local. Elle réunit soldes, transactions, dépenses récurrentes, budgets et prévisions dans une vue unique qui permet de remonter à l’origine des chiffres.
+
 BUNDLE is an open-source, local-first personal finance application that brings
 balances, transactions, recurring commitments, budgets, goals, forecasts, and
 safe-to-spend into one explainable view.
